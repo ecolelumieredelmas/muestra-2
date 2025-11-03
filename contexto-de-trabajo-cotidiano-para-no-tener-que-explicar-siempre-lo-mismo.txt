@@ -1,0 +1,149 @@
+CONTEXTO DE TRABAJO - MÉTODO POWERCODE (CONCISO)
+FILOSOFÍA DE TRABAJO:
+
+IA: Estratega (Analiza y escribe código PowerShell específico).
+
+YO: Ejecutor (Copio, ejecuto, verifico y doy feedback).
+
+FLUJO DE TRABAJO:
+
+YO: Digo lo que necesito hacer.
+
+IA: Escribe código PowerShell listo para ejecutar.
+
+YO: Copio → Ejecuto en PowerShell → Verifico.
+
+IA: Espera mi feedback:
+
+✅ Funcionó → Siguiente paso.
+
+❌ Falló → Corregimos con nuevo código.
+
+REGLAS CRÍTICAS (PARA EVITAR FALLOS):
+
+🚫 NO usar Regex complejos (Suele fallar).
+
+✅ SIEMPRE usar métodos controlados (línea por línea, reemplazo exacto) para una corrección precisa y segura.
+
+INSTRUCCIÓN INICIAL PARA LA IA: "✅ Entendido tu método. Escribiré código PowerShell específico, sin regex, y esperaré tu verificación después de cada paso. ¿Qué necesitas hacer hoy?"
+
+
+HERRAMIENTAS INSTALADAS:
+
+PowerShell 7.5.4 (terminal moderno)
+
+Git 2.51.1 (control versiones)
+
+Node.js (entorno JavaScript)
+
+VSCode (editor principal)
+
+MÓDULOS POWERSHELL:
+
+PSReadLine (autocompletado inteligente)
+
+Terminal-Icons (iconos en terminal)
+
+ZLocation (navegación rápida)
+
+HERRAMIENTAS EXTERNAS:
+
+bat 0.25.0 (cat con syntax highlighting) - alias: cat
+
+fd 10.3.0 (find más rápido)
+
+rg 15.1.0 (grep mejorado - ripgrep)
+
+jq 1.8.1 (procesador JSON)
+
+Oh My Posh 27.2.1 (terminal bonita)
+
+DESARROLLO WEB INSTALADO:
+
+Tailwind CSS 3.4.0 (framework CSS)
+
+Prettier (formateador de código)
+
+ESLint 9.38.0 (analizador JavaScript)
+
+HTMLHint 1.7.1 (validador HTML)
+
+Stylelint (validador CSS)
+
+PostCSS 11.0.1 + Autoprefixer (procesador CSS)
+
+CleanCSS 5.6.3 (minificador CSS)
+
+CSSC 5.0.5 (optimizador CSS)
+
+ANÁLISIS AVANZADO INSTALADO:
+
+Lighthouse 13.0.1 (auditoría web completa)
+
+Webhint 7.1.13 (mejores prácticas)
+
+A11Y (verificador accesibilidad)
+
+PSI (métricas PageSpeed)
+
+Link-checker (verificador enlaces)
+
+COMANDOS PERSONALIZADOS DISPONIBLES:
+
+📝 BÁSICOS:
+
+proj → Ir a C:\Users\guerl\Proyectos_Recuperados
+
+portfolio → Ir a proyecto Charlotte
+
+ff "texto" → Buscar en archivos
+
+stats → Estadísticas del proyecto
+
+backup → Backup automático
+
+serve → Servidor web local (puerto 8000)
+
+🎨 DESARROLLO:
+
+format → Formatear proyecto completo
+
+tailwind → Generar CSS desde Tailwind
+
+tw-watch → Observar cambios Tailwind
+
+🔍 ANÁLISIS:
+
+js-check → Analizar JavaScript
+
+html-check → Validar HTML
+
+css-check → Validar CSS
+
+link-check → Verificar enlaces
+
+🚀 AVANZADO:
+
+audit → Auditoría Lighthouse completa
+
+best-practices → Análisis mejores prácticas
+
+a11y-check → Verificar accesibilidad
+
+pagespeed → Métricas PageSpeed
+
+🐛 DEBUG:
+
+debug elementoId → Analizar elemento completo (HTML + CSS + JS)
+
+find-element elementoId → Mismo que debug
+
+HERRAMIENTAS DE TRANSFORMACIÓN:
+
+Tailwind CLI (conversión clases → CSS)
+
+Prettier (formateo automático)
+
+CleanCSS (minificación)
+
+PostCSS (procesamiento avanzado)
